@@ -206,19 +206,19 @@ camY_gf = 450
 Define cómo se mueve la cámara al seguir notas.  
 Estructura: `{x,y}` — valores relativos que multiplican el offset.
 
-### Notas oponente
+**Notas oponente**
 - `{-1,0}` → Izquierda  
 - `{0,1}` → Abajo  
 - `{0,-1}` → Arriba  
 - `{1,0}` → Derecha  
 
-### Notas jugador
+**Notas jugador**
 - `{-1,0}` → Izquierda  
 - `{0,1}` → Abajo  
 - `{0,-1}` → Arriba  
 - `{1,0}` → Derecha  
 
-### Valores por defecto en `vars`
+**Valores por defecto en `vars`**
 ```lua
 directionOffsets = {
     {-1,0}, -- opponent left
