@@ -163,7 +163,8 @@ Cada variable incluye: **descripción**, **uso** y **valor por defecto**.
 
 ---
 
-## 🎬 Posiciones de cámara (requiere `CustomCam`)
+## 🎬 Posiciones de cámara
+`(requiere `CustomCam`)`
 
 - **camX_opponent / camY_opponent** → Cámara sobre el oponente.  
 - **camX_player / camY_player** → Cámara sobre el jugador.  
